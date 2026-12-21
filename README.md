@@ -2,7 +2,7 @@
 
 <!-- 顶部动态打字欢迎语 -->
 <a href="https://github.com/Dens-JZ">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=520&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Dens-JZ+%F0%9F%90%B6;%E5%85%A8%E6%A0%88%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+AI+%E6%8E%A2%E7%B4%A2%E8%80%85;%E7%99%BD%E5%A4%A9%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E6%99%9A%E4%B8%8A%E8%B7%9F+AI+%E5%94%A0%E5%97%91" alt="Typing SVG" />
+  <img src="https://img.shields.io/github/followers/Dens-JZ?label=关注者&style=for-the-badge&color=18181B&labelColor=3B82F6" alt="Followers"" />
 </a>
 
 <br/>
